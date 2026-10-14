@@ -1,2 +1,19 @@
-# AI-Decision-Support-System-for-ERP-MES-Production-Data
-prototype importing ERP/MES-style manufacturing data to track KPIs including OEE, downtime, scrap rate, and cycle time. Isolation Forest anomaly detection and Random Forest downtime-risk prediction, surfaced through a Streamlit dashboard of KPI trends, anomalies, and alerts.
+# AI Decision Support for ERP/MES Production Data (Capstone)
+
+## What this project is
+Prototype decision-support layer for ERP + MES style production data:
+- Computes KPIs (OEE, downtime, scrap rate, cycle time, throughput)
+- Detects anomalies (IsolationForest)
+- Predicts high downtime risk for the next shift (RandomForest)
+- Provides an Alerts Center with an action queue and downtime-reason Pareto
+
+## Tech stack
+- Python, pandas, scikit-learn
+- SQLite (capstone_demo.db)
+- Streamlit dashboard
+
+## How to run (Windows)
+```powershell
+cd C:\capstone-ai-erp-mes
+.venv\Scripts\Activate.ps1
+streamlit run dashboard\streamlit_app.py
